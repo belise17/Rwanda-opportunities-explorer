@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 
 import { seedOpportunities } from "./data/seedOpportunities";
 
-import Button from "./components/Button";
+import Button from "./components/Button";   
 import Badge from "./components/Badge";
 import OpportunityList from "./components/OpportunityList";
 import OpportunityFilters from "./components/OpportunityFilters";
